@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Bank Customer Churn Dashboard",
+    "tag": "Power BI",
+    "description": "Multi-page dashboard on 10,000 bank customers across France, Germany and Spain. Overall churn is 20.4% and rises sharply with age (56% at 50-59 vs 8% at 18-29), with Germany the highest of the three countries.",
+    "tools": [
+      "Power BI",
+      "DAX",
+      "Power Query"
+    ],
+    "link": "https://github.com/yasmin-1410/Bank_Churn_Dashboard",
+    "linkText": "View on GitHub"
+  },
+  {
+    "title": "Layoffs Data Analysis",
+    "tag": "SQL",
+    "description": "MySQL project that cleans and explores a global layoffs dataset. Cleaned in a staging table (removed duplicates, standardized text and dates, filled missing industries with self-joins), then used window functions to calculate rolling monthly layoffs and rank the top 5 companies per year.",
+    "tools": [
+      "MySQL",
+      "CTEs",
+      "Window Functions",
+      "Joins"
+    ],
+    "link": "https://github.com/yasmin-1410/layoffs-data-analysis-sql",
+    "linkText": "View on GitHub"
+  },
+  {
+    "title": "Mercado Nova Sales & Delivery Dashboard",
+    "tag": "Excel Dashboard",
+    "description": "Interactive dashboard on 2017-2018 orders, revenue and delivery performance. Combined monthly files with Power Query and added slicers and VBA search boxes. Built during iCareer & EraaSoft training.",
+    "tools": [
+      "Excel",
+      "Power Query",
+      "Pivot Tables",
+      "VBA"
+    ],
+    "link": "https://github.com/yasmin-1410/Mercado-Nova-Dashboard",
+    "linkText": "View on GitHub"
+  },
+  {
+    "title": "Spotify 2010-2017 Analysis",
+    "tag": "Data Analysis",
+    "description": "Analysis of Spotify playlist data with Streamlit apps for top artists, tracks and playlists. In 2017, Top Pop was the most common playlist, and track duration showed no strong link to follower count.",
+    "tools": [
+      "Python",
+      "pandas",
+      "Streamlit"
+    ],
+    "link": "https://github.com/yasmin-1410/Spotify_Million",
+    "linkText": "View on GitHub"
+  },
+  {
+    "title": "Spam or Ham Message Classifier",
+    "tag": "Machine Learning",
+    "description": "Classifies text messages as spam or ham. Cleaned 5,572 messages, preprocessed them with NLTK (stopwords, stemming), and trained Multinomial Naive Bayes on CountVectorizer features. With Stratified K-Fold cross-validation the model reached 98% accuracy and 0.86 spam recall (0.78 on a single split). Deployed with Streamlit and Hugging Face Spaces and packaged with Docker.",
+    "tools": [
+      "Python",
+      "NLTK",
+      "scikit-learn",
+      "Streamlit",
+      "Docker"
+    ],
+    "link": "https://github.com/yasmin-1410/Spam_or_Ham_prediction",
+    "linkText": "View on GitHub"
+  },
+  {
+    "title": "Smart Plant System (Graduation Project)",
+    "tag": "Team Lead · Recommendation System + IoT",
+    "description": "Full-stack IoT and web platform for a plant store, with plant recommendations and automated irrigation. As team leader, I built the recommendation system (scraped my own plant dataset, then combined TF-IDF and Sentence-Transformer embeddings into a hybrid score) and the ESP32 irrigation system that stores sensor readings in PostgreSQL.",
+    "tools": [
+      "Python",
+      "BeautifulSoup",
+      "Sentence-Transformers",
+      "Flask",
+      "PostgreSQL"
+    ]
+  }
+]
