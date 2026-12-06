@@ -25,6 +25,46 @@
     "linkText": "View on GitHub"
   },
   {
+    "title": "Hotel Bookings Dashboard",
+    "tag": "Excel Dashboard",
+    "description": "Three-page interactive dashboard on 119,390 hotel bookings (2015-2017). 37% of bookings were cancelled, about 16.7M in potential lost revenue, and cancellations climb from 18% for short lead times to 51% for long ones. Cleaned and modeled with Power Query and DAX measures, with slicers that filter every page.",
+    "tools": [
+      "Excel",
+      "Power Query",
+      "DAX",
+      "Pivot Tables",
+      "Slicers"
+    ],
+    "link": "https://github.com/yasmin-1410/Hotel_Booking_Excel_Dashboard",
+    "linkText": "View on GitHub"
+  },
+  {
+    "title": "Smart Plant System (Graduation Project)",
+    "tag": "Team Lead · Recommendation System + IoT",
+    "description": "Full-stack IoT and web platform for a plant store, with plant recommendations and automated irrigation. As team leader, I built the recommendation system (scraped my own plant dataset, then combined TF-IDF and Sentence-Transformer embeddings into a hybrid score) and the ESP32 irrigation system that stores sensor readings in PostgreSQL.",
+    "tools": [
+      "Python",
+      "BeautifulSoup",
+      "Sentence-Transformers",
+      "Flask",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "title": "Spam or Ham Message Classifier",
+    "tag": "Machine Learning",
+    "description": "Classifies text messages as spam or ham. Cleaned 5,572 messages, preprocessed them with NLTK (stopwords, stemming), and trained Multinomial Naive Bayes on CountVectorizer features. With Stratified K-Fold cross-validation the model reached 98% accuracy and 0.86 spam recall (0.78 on a single split). Deployed with Streamlit and Hugging Face Spaces and packaged with Docker.",
+    "tools": [
+      "Python",
+      "NLTK",
+      "scikit-learn",
+      "Streamlit",
+      "Docker"
+    ],
+    "link": "https://github.com/yasmin-1410/Spam_or_Ham_prediction",
+    "linkText": "View on GitHub"
+  },
+  {
     "title": "Mercado Nova Sales & Delivery Dashboard",
     "tag": "Excel Dashboard",
     "description": "Interactive dashboard on 2017-2018 orders, revenue and delivery performance. Combined monthly files with Power Query and added slicers and VBA search boxes. Built during iCareer & EraaSoft training.",
@@ -48,31 +88,5 @@
     ],
     "link": "https://github.com/yasmin-1410/Spotify_Million",
     "linkText": "View on GitHub"
-  },
-  {
-    "title": "Spam or Ham Message Classifier",
-    "tag": "Machine Learning",
-    "description": "Classifies text messages as spam or ham. Cleaned 5,572 messages, preprocessed them with NLTK (stopwords, stemming), and trained Multinomial Naive Bayes on CountVectorizer features. With Stratified K-Fold cross-validation the model reached 98% accuracy and 0.86 spam recall (0.78 on a single split). Deployed with Streamlit and Hugging Face Spaces and packaged with Docker.",
-    "tools": [
-      "Python",
-      "NLTK",
-      "scikit-learn",
-      "Streamlit",
-      "Docker"
-    ],
-    "link": "https://github.com/yasmin-1410/Spam_or_Ham_prediction",
-    "linkText": "View on GitHub"
-  },
-  {
-    "title": "Smart Plant System (Graduation Project)",
-    "tag": "Team Lead · Recommendation System + IoT",
-    "description": "Full-stack IoT and web platform for a plant store, with plant recommendations and automated irrigation. As team leader, I built the recommendation system (scraped my own plant dataset, then combined TF-IDF and Sentence-Transformer embeddings into a hybrid score) and the ESP32 irrigation system that stores sensor readings in PostgreSQL.",
-    "tools": [
-      "Python",
-      "BeautifulSoup",
-      "Sentence-Transformers",
-      "Flask",
-      "PostgreSQL"
-    ]
   }
 ]
